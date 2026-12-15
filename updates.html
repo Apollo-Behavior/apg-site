@@ -23,6 +23,9 @@
 <style>
 body{margin:0;background:#fbf9f5}
 :where(a){color:#005f87}:where(a):hover{color:#003e57}
+.flt{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #8c8473;background:#fff;color:#0f2a3a;font:600 15px/20px "Public Sans",Arial,sans-serif;cursor:pointer}
+.flt[aria-pressed="true"]{background:#003e57;border-color:#003e57;color:#f5f0e6}
+.flt:focus-visible{outline:3px solid #005f87;outline-offset:2px}
 </style>
 <link rel="stylesheet" href="css/bundle.css">
 <link rel="stylesheet" href="css/apg-tokens.css">
@@ -35,45 +38,91 @@ body{margin:0;background:#fbf9f5}
   <nav class="apg-nav" aria-label="Main">
     <a href="index.html">Home</a>
     <a href="about.html">About</a>
-    <a href="updates.html" aria-current="page">Policy updates</a>
+    <a href="updates.html" aria-current="page">Advocacy &amp; updates</a>
     <a href="contact.html">Contact</a>
-    <a class="apg-btn apg-btn--primary" href="join.html">Membership</a>
+    <a class="apg-btn apg-btn--primary" href="join.html">Join APG</a>
   </nav>
 </header>
 
 <section class="apg-pagehero apg-pagehero--photo on-dark">
   <div class="apg-pagehero__text">
+    <span class="apg-eyebrow">Advocacy &amp; updates</span>
     <h1 class="apg-h1">Policy updates</h1>
+    <p>Georgia legislation, Medicaid enrollment requirements and coverage information for families and clinical groups.</p>
   </div>
   <figure class="apg-pagehero__photo"><img src="assets/georgia-capitol-interior.jpg" alt="The grand staircase inside the Georgia State Capitol"></figure>
 </section>
 
+<section class="apg-section" style="padding-bottom: 0;">
+  <div class="apg-wrap">
+    <div class="apg-callout" role="note">
+      <span class="apg-callout__mark" aria-hidden="true" style="width: 40px; height: 40px;"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M22 8c0-2.3-.8-4.3-2-6"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path><path d="M4 2C2.8 3.7 2 5.7 2 8"></path></svg></span>
+      <div><h2 class="apg-h4">Medicaid coverage for families</h2><p>For help finding a participating provider, contact the health plan on your Medicaid card. Visit <a href="https://medicaid.georgia.gov/">Georgia Medicaid</a> for program information.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="apg-section">
-  <div class="apg-wrap" style="max-width: 72ch; display: grid; gap: 16px;">
-    <h2 class="apg-h2">Georgia Medicaid provider enrollment</h2>
-    <p>Check enrollment requirements for your provider type in the <a href="https://www.mmis.georgia.gov/">Georgia Medicaid portal</a>. For documentation questions, contact Georgia Medicaid.</p>
+  <div class="apg-wrap" style="display: flex; align-items: end; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 32px;">
+    <div style="display: grid; gap: 12px;"><span class="apg-eyebrow">Georgia</span><h2 class="apg-h2">Policy resources</h2></div>
+    <div style="display: flex; gap: 8px; flex-wrap: wrap;" role="group" aria-label="Filter updates">
+      <button class="flt" type="button" aria-pressed="true" data-filter="all">All</button><button class="flt" type="button" aria-pressed="false" data-filter="policy">State policy</button><button class="flt" type="button" aria-pressed="false" data-filter="enrollment">Medicaid</button>
+    </div>
+  </div>
+  <div class="apg-wrap" style="display: grid; gap: 24px;">
+
+      <article class="apg-update" id="policy" data-kind="policy" style="grid-template-columns: 360px minmax(0, 1fr); grid-template-rows: auto;">
+        <img class="apg-update__media" src="assets/updates/georgia-flag.jpg" alt="The Georgia state flag" style="height: 100%; min-height: 220px; aspect-ratio: auto; object-fit: cover; background: #ffffff;">
+        <div class="apg-update__body" style="padding: 32px;">
+        <div class="apg-update__meta"><span class="apg-tag apg-tag--win">State policy</span><span class="apg-topic"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 18v-7"></path><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"></path><path d="M14 18v-7"></path><path d="M18 18v-7"></path><path d="M3 22h18"></path><path d="M6 18v-7"></path></svg>Legislation</span></div>
+          <h3 class="apg-h3">Georgia’s budget and autism services</h3>
+          <p style="max-width: 68ch;">The Georgia General Assembly publishes proposed bills, amendments and voting records. Check the latest version and its status before relying on a proposed change to Medicaid funding. <a href="https://www.legis.ga.gov/">Georgia General Assembly ↗</a></p>
+        </div>
+      </article>
+
+      <article class="apg-update" id="enrollment" data-kind="enrollment" style="grid-template-columns: 360px minmax(0, 1fr); grid-template-rows: auto;">
+        <img class="apg-update__media" src="assets/updates/gammis.jpg" alt="GAMMIS, the Georgia Medicaid Management Information System, logo" style="height: 100%; min-height: 220px; aspect-ratio: auto; object-fit: contain; background: #ffffff;">
+        <div class="apg-update__body" style="padding: 32px;">
+        <div class="apg-update__meta"><span class="apg-tag apg-tag--alert">Medicaid</span><span class="apg-topic"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path></svg>Enrollment</span></div>
+          <h3 class="apg-h3">Georgia Medicaid provider enrollment</h3>
+          <p style="max-width: 68ch;">Enrollment requirements vary by provider type. Check the Georgia Medicaid portal for current application forms and licensing requirements. Direct questions about an application to the agency handling it. <a href="https://www.mmis.georgia.gov/">Georgia Medicaid portal ↗</a></p>
+        </div>
+      </article>
+
+
+      <p class="apg-muted" data-empty hidden>No posts in this category yet.</p>
+
   </div>
 </section>
 
 <section class="apg-section apg-section--limestone">
   <div class="apg-section__head">
+    <span class="apg-eyebrow">Association news</span>
     <h2 class="apg-h2">APG on Facebook</h2>
+    <p>APG also shares public notices and legislative updates on LinkedIn.</p>
   </div>
   <div class="apg-wrap" style="display: flex; justify-content: center;"><div class="apg-fbfeed" data-fb-feed="720"><div class="apg-fbfeed__fallback" style="min-height: 720px;"><span>Loading APG&#39;s Facebook feed…</span><a href="https://www.facebook.com/AutismProvidersOfGeorgia/" target="_blank" rel="noopener">View APG on Facebook ↗</a></div></div></div>
-  <div class="apg-feed__foot"><a href="https://www.linkedin.com/company/autism-providers-georgia" target="_blank" rel="noopener"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>LinkedIn</a><a href="https://www.facebook.com/AutismProvidersOfGeorgia/" target="_blank" rel="noopener"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>Facebook</a></div>
+  <div class="apg-feed__foot"><a href="https://www.linkedin.com/company/autism-providers-georgia" target="_blank" rel="noopener"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>Follow APG on LinkedIn</a><a href="https://www.facebook.com/AutismProvidersOfGeorgia/" target="_blank" rel="noopener"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>Follow APG on Facebook</a></div>
 </section>
 
 <section class="apg-join on-dark">
   <div class="apg-join__inner">
-    <div><h2 class="apg-h2">Membership</h2><p>Clinical provider groups can apply for membership.</p></div>
-    <a class="apg-btn apg-btn--gold" style="align-self: center; justify-self: start;" href="join.html#form">View application</a>
+    <div>
+      <span class="apg-eyebrow">Membership</span>
+      <h2 class="apg-h2" style="margin-top: 16px;">Clinical provider groups can apply for membership.</h2>
+      <p>Members bring the experiences of Georgia families into discussions about autism policy.</p>
+    </div>
+    <div class="apg-join__panel">
+      <ul><li>Legislative and Medicaid updates</li><li>Public comment opportunities</li><li>Connections with other Georgia providers</li></ul>
+      <a class="apg-btn apg-btn--gold" href="join.html">Join APG <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
   </div>
 </section>
 
 <footer class="apg-footer on-dark">
   <div class="apg-footer__inner">
-    <div><img class="apg-footer__logo" src="assets/apg-logo-horizontal-reversed.png" alt="Autism Providers of Georgia"></div>
-    <div><h4>Site</h4><ul><li><a href="about.html">About</a></li><li><a href="updates.html">Policy updates</a></li><li><a href="join.html">Membership</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><img class="apg-footer__logo" src="assets/apg-logo-horizontal-reversed.png" alt="Autism Providers of Georgia"><p style="max-width: 40ch;">A professional association of clinical groups providing autism care in Georgia.</p></div>
+    <div><h4>Site</h4><ul><li><a href="about.html">About</a></li><li><a href="updates.html">Advocacy &amp; updates</a></li><li><a href="join.html">Join APG</a></li><li><a href="contact.html">Contact</a></li></ul></div>
     <div><h4>Contact</h4><ul><li><a href="mailto:info@autismga.org">info@autismga.org</a></li><li><div class="apg-social"><a href="https://www.linkedin.com/company/autism-providers-georgia" aria-label="APG on LinkedIn" target="_blank" rel="noopener"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></a><a href="https://www.facebook.com/AutismProvidersOfGeorgia/" aria-label="APG on Facebook" target="_blank" rel="noopener"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a></div></li></ul></div>
   </div>
   <div class="apg-footer__legal"><span>Autism Providers of Georgia is a 501(c)(6) nonprofit professional association.</span></div>
