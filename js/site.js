@@ -27,24 +27,31 @@
       });
     });
   }
-  // Facebook page feed (Meta Page Plugin). Width is read from the container so it fits phones too.
-  var FB_PAGE = 'https://www.facebook.com/AutismProvidersOfGeorgia/';
-  document.querySelectorAll('[data-fb-feed]').forEach(function (box) {
-    var h = parseInt(box.getAttribute('data-fb-feed'), 10) || 640;
-    box.style.minHeight = h + 'px';
-    var w = Math.max(180, Math.min(500, Math.floor(box.clientWidth || 500)));
-    var src = 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent(FB_PAGE) +
-      '&tabs=timeline&width=' + w + '&height=' + h +
-      '&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false';
-    var f = document.createElement('iframe');
-    f.src = src; f.width = w; f.height = h; f.title = 'Autism Providers of Georgia on Facebook';
-    f.setAttribute('scrolling', 'no'); f.setAttribute('frameborder', '0');
-    f.setAttribute('allow', 'clipboard-write; encrypted-media; picture-in-picture; web-share');
-    f.style.height = h + 'px';
-    // Drop the "Loading…" placeholder once Facebook answers; otherwise it pushes the feed out of the box.
-    var fallback = box.querySelector('.apg-fbfeed__fallback');
-    f.addEventListener('load', function () { if (fallback) fallback.remove(); });
-    box.appendChild(f);
+  // Meta may load a header without posts. Keep both profile links outside the frame.
+  document.querySelectorAll('.apg-fbfeed details').forEach(function (preview) {
+    var page = preview.parentElement.querySelector('a[href^="https://www.facebook.com/"]');
+    if (!page) return;
+    preview.hidden = false;
+    preview.addEventListener('toggle', function () {
+      var frame = preview.querySelector('iframe');
+      if (!preview.open) {
+        if (frame) frame.remove();
+        return;
+      }
+      if (frame) return;
+      var width = Math.min(500, preview.clientWidth);
+      var params = new URLSearchParams({
+        href: page.href, tabs: 'timeline', width: width, height: 400,
+        small_header: 'false', adapt_container_width: 'true',
+        hide_cover: 'true', show_facepile: 'false'
+      });
+      frame = document.createElement('iframe');
+      frame.title = 'Autism Providers of Georgia on Facebook';
+      frame.width = width;
+      frame.height = 400;
+      frame.src = 'https://www.facebook.com/plugins/page.php?' + params;
+      preview.appendChild(frame);
+    });
   });
 
   var filters = document.querySelectorAll('[data-filter]');
