@@ -2,7 +2,7 @@
 
 A static preview of the proposed Autism Providers of Georgia (autismga.org) redesign, for review only. It is not the official APG site.
 
-- `index.html` includes five keyboard-accessible Member benefits tabs. Keep the descriptions in sync with `join.html`.
+- `index.html` includes seven keyboard-accessible Member benefits tabs. Keep the six benefit summaries in sync with `join.html`.
 - `about.html`, `updates.html`, `join.html`, `faq.html`, `contact.html`
 
 **FAQ is hidden for now.** `faq.html` is still in the repo and reachable by direct URL, but it's unlinked from the nav, footer and 404 page and left out of `sitemap.xml` and `llms.txt`. If the site launches while it's hidden, keep the `noindex` meta tag on `faq.html`. To bring it back, restore the links and those two entries (see the commit "Hide FAQ page from navigation").
@@ -13,7 +13,7 @@ Plain HTML/CSS/JS with no build step. Styles come from the APG design system (`c
 
 Lead with access to autism care for Georgia families. State the purpose directly. Save specific examples for questions where they help someone take a next step. Keep the four priorities in order — quality care for Georgia families, continuity of care, availability of services and transparent regulations.
 
-Write for readers scanning an informational website. Use descriptive headings, short summaries and labels for related items. Reserve questions for the FAQ and keep each answer direct. Preserve useful context without adding conversational lead-ins. Skip slogans, repeated labels and explanations of familiar links. Spell out agency names. Describe what members contribute and how state officials and health plans participate. Clinical provider groups can apply for membership. APG does not provide therapy, handle individual disputes or promise acceptance.
+Write for readers scanning an informational website. Keep the original section hierarchy, navigation labels and supporting imagery. Use descriptive headings, short summaries and labels for related items. Reserve questions for the FAQ and keep each answer direct. Preserve useful context without adding conversational lead-ins. Skip slogans, repeated labels and explanations of familiar links. Spell out agency names. Describe what members contribute and how state officials and health plans participate. Clinical provider groups can apply for membership. APG does not provide therapy, handle individual disputes or promise acceptance.
 
 Before posting policy news, check the official source, effective date and who is affected. The previous payment increase and certification upload instructions are on hold pending verification. Keep news summaries, page descriptions, structured data and `llms.txt` consistent.
 

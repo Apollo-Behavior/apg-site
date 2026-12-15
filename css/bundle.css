@@ -176,7 +176,7 @@
 .apg-fw__label { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-5); }
 .apg-fw__label h3 { font-family: var(--font-serif); font-size: 24px; line-height: 30px; font-weight: 600; color: var(--on-capitol); }
 .apg-fw__label span { font-size: 14px; line-height: 20px; color: var(--on-capitol-muted); }
-.apg-fw__rail { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-2); list-style: none; margin: 0; padding: 0; }
+.apg-fw__rail { position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-2); list-style: none; margin: 0; padding: 0; }
 .apg-fw__rail::before { content: ""; position: absolute; left: 4%; right: 4%; top: 23px; height: 2px; background: var(--line-inverse); }
 .apg-fw__step { position: relative; display: grid; justify-items: center; gap: var(--space-3); padding: 0 var(--space-1) var(--space-3); background: none; border: 0; border-radius: var(--radius-md); color: var(--on-capitol-muted); font: 600 14px/19px var(--font-sans); text-align: center; cursor: pointer; }
 .apg-fw__step .dot { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-capitol); border: 2px solid var(--line-inverse); font-family: var(--font-serif); font-size: 18px; font-weight: 600; color: var(--on-capitol); transition: background-color .15s, border-color .15s, color .15s; }

@@ -1,4 +1,4 @@
-// APG demo site: member benefits tabs and Facebook feed. No dependencies.
+// APG demo site: framework rail tabs + updates filter. No dependencies.
 (function () {
   var rail = document.querySelector('.apg-fw__rail');
   if (rail) {
@@ -46,4 +46,21 @@
     f.addEventListener('load', function () { if (fallback) fallback.remove(); });
     box.appendChild(f);
   });
+
+  var filters = document.querySelectorAll('[data-filter]');
+  if (filters.length) {
+    var posts = document.querySelectorAll('[data-kind]');
+    var empty = document.querySelector('[data-empty]');
+    filters.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = b.getAttribute('data-filter'), shown = 0;
+        filters.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        posts.forEach(function (p) {
+          var on = f === 'all' || p.getAttribute('data-kind') === f;
+          p.hidden = !on; if (on) shown++;
+        });
+        if (empty) empty.hidden = shown > 0;
+      });
+    });
+  }
 })();
