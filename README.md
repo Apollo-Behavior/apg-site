@@ -2,14 +2,20 @@
 
 A static preview of the proposed Autism Providers of Georgia (autismga.org) redesign, for review only. It is not the official APG site.
 
-- `index.html`: Home (the "How APG works" rail is clickable; all seven steps are in the HTML so search engines and AI tools can read them without JavaScript)
-- `about.html`, `updates.html` (filter buttons work), `join.html`, `faq.html`, `contact.html`
+- `index.html` includes five keyboard-accessible Member benefits tabs. Keep the descriptions in sync with `join.html`.
+- `about.html`, `updates.html`, `join.html`, `faq.html`, `contact.html`
 
 **FAQ is hidden for now.** `faq.html` is still in the repo and reachable by direct URL, but it's unlinked from the nav, footer and 404 page and left out of `sitemap.xml` and `llms.txt`. If the site launches while it's hidden, keep the `noindex` meta tag on `faq.html`. To bring it back, restore the links and those two entries (see the commit "Hide FAQ page from navigation").
 
 Plain HTML/CSS/JS with no build step. Styles come from the APG design system (`css/bundle.css`, `css/apg-tokens.css`). Icons: Lucide (ISC license).
 
-Bracketed text like `[rate]` or `[APG to confirm: …]` marks content still to be supplied. Each one has a `<!-- TODO(launch) -->` comment; list them with `grep -rn "TODO(launch)" .`
+## Editorial guidance
+
+Lead with access to autism care for Georgia families. State the purpose directly. Save specific examples for questions where they help someone take a next step. Keep the four priorities in order — quality care for Georgia families, continuity of care, availability of services and transparent regulations.
+
+Write for readers scanning an informational website. Use descriptive headings, short summaries and labels for related items. Reserve questions for the FAQ and keep each answer direct. Preserve useful context without adding conversational lead-ins. Skip slogans, repeated labels and explanations of familiar links. Spell out agency names. Describe what members contribute and how state officials and health plans participate. Clinical provider groups can apply for membership. APG does not provide therapy, handle individual disputes or promise acceptance.
+
+Before posting policy news, check the official source, effective date and who is affected. The previous payment increase and certification upload instructions are on hold pending verification. Keep news summaries, page descriptions, structured data and `llms.txt` consistent.
 
 ## Hosting (Cloudflare Pages)
 
@@ -34,8 +40,8 @@ Until launch, every page is `noindex` (the meta tag on each page plus `X-Robots-
 
 ## Launch checklist
 
-1. Resolve every `TODO(launch)` placeholder, including the FAQ answers marked `[APG to confirm: …]`. The founder should review `faq.html`.
-2. Remove `<meta name="robots" content="noindex, nofollow">` from `index`, `about`, `updates`, `join`, `faq` and `contact` (keep it on `404.html`).
+1. Review the FAQ, verify the external membership form and confirm any policy notices against the issuing agency’s guidance.
+2. Remove `<meta name="robots" content="noindex, nofollow">` from `index`, `about`, `updates`, `join` and `contact` (keep it on `404.html` and the hidden FAQ).
 3. In `_headers`, remove the `X-Robots-Tag` line under `/*`. Keep the `pages.dev` rules so preview copies stay out of search.
 4. Add the `autismga.org` custom domain to the Pages project.
 5. Add 301 redirects in a `_redirects` file for any old autismga.org URLs that don't exist here.

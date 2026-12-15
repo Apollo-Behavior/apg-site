@@ -1,16 +1,14 @@
 # Autism Providers of Georgia (APG)
 
-> Autism Providers of Georgia (APG) is a 501(c)(6) nonprofit professional association for organizations and clinicians who provide autism services, including applied behavior analysis (ABA), in Georgia. APG advocates for fair reimbursement, transparent regulation and stable Medicaid policy before the Georgia General Assembly, the Department of Community Health (DCH), the Commissioner of Insurance and Georgia's Medicaid care management organizations (CMOs).
-
-APG is an association, not a therapy provider: it does not deliver ABA therapy or diagnose autism. Contact: info@autismga.org, 5050 Research Court, Suite 125, Suwanee, GA 30024.
+Autism Providers of Georgia is a professional association of clinical provider groups working to improve access to autism care for Georgia families. APG does not provide therapy or diagnose autism. Email info@autismga.org.
 
 ## Pages
 
-- [Home](https://autismga.org/): APG's goals, what it does for members, and recent advocacy updates
-- [About](https://autismga.org/about): who APG is and where it represents providers
-- [Advocacy & updates](https://autismga.org/updates): advocacy wins, member alerts and policy updates
-- [Join](https://autismga.org/join): membership for ABA provider organizations and individual clinicians
-- [Contact](https://autismga.org/contact): email, mailing address and social channels
+- [Home](https://autismga.org/) — Autism Providers of Georgia is a professional association of clinical provider groups working to improve access to autism care for Georgia families.
+- [About](https://autismga.org/about) — How Autism Providers of Georgia works with state officials and health plans to improve access to autism care.
+- [Membership](https://autismga.org/join) — Clinical provider groups can apply for membership in Autism Providers of Georgia.
+- [Contact](https://autismga.org/contact) — Email Autism Providers of Georgia at info@autismga.org.
+- [Policy updates](https://autismga.org/updates) — Georgia Medicaid provider enrollment information and policy updates from Autism Providers of Georgia.
 
 ## Elsewhere
 
