@@ -23,6 +23,18 @@
 <style>
 body{margin:0;background:#fbf9f5}
 :where(a){color:#005f87}:where(a):hover{color:#003e57}
+.apg-bodies h3 { text-wrap: balance; }
+.apg-bodies p { text-wrap: pretty; }
+@media (min-width: 721px) and (max-width: 1023px) {
+  .apg .apg-bodies { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 721px) {
+  .apg-bodies .apg-body-card {
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    align-self: stretch;
+  }
+}
 </style>
 <link rel="stylesheet" href="css/bundle.css">
 <link rel="stylesheet" href="css/apg-tokens.css">
@@ -69,9 +81,9 @@ body{margin:0;background:#fbf9f5}
   </div>
   <div class="apg-wrap apg-bodies">
     <div class="apg-body-card"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 18v-7"></path><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"></path><path d="M14 18v-7"></path><path d="M18 18v-7"></path><path d="M3 22h18"></path><path d="M6 18v-7"></path></svg></span><h3 class="apg-h4">Georgia General Assembly</h3><p>Lawmakers consider bills and state budget provisions that affect autism services and Medicaid funding.</p></div>
-    <div class="apg-body-card"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12h4"></path><path d="M10 8h4"></path><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path></svg></span><h3 class="apg-h4">Georgia Department of Community Health</h3><p>The department oversees Georgia Medicaid, including coverage policies, provider enrollment and reimbursement rules.</p></div>
-    <div class="apg-body-card"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg></span><h3 class="apg-h4">Georgia Office of Commissioner of Insurance and Safety Fire</h3><p>The office oversees commercial insurance plans subject to Georgia law, including requirements for autism coverage.</p></div>
-    <div class="apg-body-card"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v4"></path><path d="M14 13h-4"></path><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path><path d="M18 6v14"></path><path d="M6 6v14"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg></span><h3 class="apg-h4">Medicaid care management organizations</h3><p>These organizations manage Medicaid health plans, credential participating providers and notify families of changes in coverage.</p></div>
+    <div class="apg-body-card"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12h4"></path><path d="M10 8h4"></path><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path></svg></span><h3 class="apg-h4">Department of Community Health</h3><p>The department sets Georgia Medicaid policies for coverage and provider payment.</p></div>
+    <div class="apg-body-card"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg></span><h3 class="apg-h4">Georgia Insurance Commissioner</h3><p>The commissioner enforces autism coverage requirements for state-regulated health plans.</p></div>
+    <div class="apg-body-card"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v4"></path><path d="M14 13h-4"></path><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path><path d="M18 6v14"></path><path d="M6 6v14"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg></span><h3 class="apg-h4">Medicaid MCOs</h3><p>Managed care organizations maintain provider networks and notify families of coverage changes.</p></div>
   </div>
 </section>
 
