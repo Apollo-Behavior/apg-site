@@ -22,6 +22,12 @@
 <style>
 body{margin:0;background:#fbf9f5}
 :where(a){color:#005f87}:where(a):hover{color:#003e57}
+@media (min-width: 901px) {
+  #form .apg-two { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+}
+@media (max-width: 900px) {
+  #form .apg-two { grid-template-columns: 1fr; }
+}
 </style>
 <link rel="stylesheet" href="css/bundle.css">
 <link rel="stylesheet" href="css/apg-tokens.css">
@@ -63,7 +69,7 @@ body{margin:0;background:#fbf9f5}
     <h1 class="apg-h1">Join Autism Providers of Georgia</h1>
     <p>Clinical provider groups can apply for membership. Members participate in Georgia’s legislative and regulatory process on issues affecting autism care.</p>
     <div class="apg-join__panel" style="padding: 0; background: none; gap: 20px;">
-      <ul><li><a style="color: inherit;" href="#benefits">Member benefits</a></li><li>Questions? <a style="color: inherit;" href="mailto:info@autismga.org">info@autismga.org</a></li></ul>
+      <ul><li><a style="color: inherit;" href="#benefits">Eligibility &amp; Benefits</a></li><li>Questions? <a style="color: inherit;" href="mailto:info@autismga.org">info@autismga.org</a></li></ul>
       <a class="apg-btn apg-btn--gold" href="#form" style="justify-self: start;">View application <span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </div>
@@ -73,26 +79,17 @@ body{margin:0;background:#fbf9f5}
 <section class="apg-section">
   <div class="apg-section__head">
     <span class="apg-eyebrow">Membership</span>
-    <h2 class="apg-h2">Eligibility and participation</h2>
+    <h2 class="apg-h2" id="benefits">Eligibility &amp; Benefits</h2>
   </div>
-  <div class="apg-wrap apg-two" style="gap: 24px;">
-    <div class="apg-focus" style="padding: 32px;"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12h4"></path><path d="M10 8h4"></path><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path></svg></span><h3 class="apg-h3">Clinical provider groups</h3><p>Membership is for clinics and companies providing autism services in Georgia, including applied behavior analysis (ABA). APG does not offer individual memberships.</p><a href="#form">View application →</a></div>
-    <div class="apg-focus" style="padding: 32px;"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></svg></span><h3 class="apg-h3">Member participation</h3><p>Clinical and administrative teams can track legislation, take part in statewide surveys and contribute to APG’s comments on proposed Medicaid rules.</p><a href="#benefits">Member benefits →</a></div>
-  </div>
-</section>
-
-<section class="apg-section apg-section--limestone">
-  <div class="apg-section__head">
-    <span class="apg-eyebrow">Participation</span>
-    <h2 class="apg-h2" id="benefits">Member benefits</h2>
-  </div>
-  <div class="apg-benefits">
-    <div class="apg-benefit"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 18v-7"></path><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"></path><path d="M14 18v-7"></path><path d="M18 18v-7"></path><path d="M3 22h18"></path><path d="M6 18v-7"></path></svg></span><div><h3 class="apg-h4">Legislative tracking</h3><p>Summaries of Georgia bills and budget proposals affecting autism services.</p></div></div>
-    <div class="apg-benefit"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M22 8c0-2.3-.8-4.3-2-6"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path><path d="M4 2C2.8 3.7 2 5.7 2 8"></path></svg></span><div><h3 class="apg-h4">Policy updates</h3><p>Medicaid notices and deadlines for public comment.</p></div></div>
-    <div class="apg-benefit"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg></span><div><h3 class="apg-h4">Professional network</h3><p>Opportunities to exchange ideas with clinical groups across Georgia.</p></div></div>
-    <div class="apg-benefit"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"></path><path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"></path><path d="M8 6v8"></path></svg></span><div><h3 class="apg-h4">Coverage changes</h3><p>Discussion of coverage changes and how to help families maintain care.</p></div></div>
-    <div class="apg-benefit"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19v3"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><rect x="9" y="2" width="6" height="13" rx="3"></rect></svg></span><div><h3 class="apg-h4">Public testimony</h3><p>Opportunities to contribute clinical examples to public hearings.</p></div></div>
-    <div class="apg-benefit"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg></span><div><h3 class="apg-h4">Statewide data</h3><p>Member survey findings on staffing needs and access to care.</p></div></div>
+  <div class="apg-wrap apg-two" style="gap: 24px; align-items: stretch;">
+    <div class="apg-focus" style="padding: 32px;"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12h4"></path><path d="M10 8h4"></path><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path></svg></span>
+      <h3 class="apg-h3">Who is eligible?</h3>
+      <p>APG welcomes applications from clinical provider groups, including clinics and companies that provide autism services in Georgia.</p>
+    </div>
+    <div class="apg-focus" style="padding: 32px;"><span class="apg-icon-tile"><svg class="apg-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></svg></span>
+      <h3 class="apg-h3">Member benefits</h3>
+      <p>Members follow Georgia legislation and Medicaid changes, connect with other providers and contribute to statewide surveys and public testimony.</p>
+    </div>
   </div>
 </section>
 
@@ -101,10 +98,10 @@ body{margin:0;background:#fbf9f5}
     <div style="display: grid; gap: 16px; align-content: start;">
       <span class="apg-eyebrow">Application</span>
       <h2 class="apg-h2">Apply for your organization</h2>
-    <p>For current dues, email <a href="mailto:info@autismga.org">info@autismga.org</a>.</p>
-    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf85veuIQAZkMaW5wPzvX2eg8OOgLTVFGBYzyspt52fDcQsGQ/viewform" target="_blank" rel="noopener">Open the application in a new tab ↗</a></p>
+      <p>For more information, email <a href="mailto:info@autismga.org">info@autismga.org</a>.</p>
+      <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf85veuIQAZkMaW5wPzvX2eg8OOgLTVFGBYzyspt52fDcQsGQ/viewform" target="_blank" rel="noopener">Open the application in a new tab ↗</a></p>
     </div>
-    <iframe title="Autism Providers of Georgia membership application" src="https://docs.google.com/forms/d/e/1FAIpQLSf85veuIQAZkMaW5wPzvX2eg8OOgLTVFGBYzyspt52fDcQsGQ/viewform?embedded=true" loading="lazy" style="width: 100%; height: 560px; border: 0;"></iframe>
+    <iframe title="Autism Providers of Georgia membership application" src="https://docs.google.com/forms/d/e/1FAIpQLSf85veuIQAZkMaW5wPzvX2eg8OOgLTVFGBYzyspt52fDcQsGQ/viewform?embedded=true" loading="lazy" style="width: 100%; height: clamp(560px, 80vh, 900px); border: 0;"></iframe>
   </div>
 </section>
 

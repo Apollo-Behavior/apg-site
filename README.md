@@ -2,7 +2,7 @@
 
 The Autism Providers of Georgia website is hosted on Cloudflare Pages at https://autismga.org.
 
-- `index.html` includes seven keyboard-accessible Member benefits tabs. Keep the six benefit summaries in sync with `join.html`.
+- `index.html` includes seven keyboard-accessible Member benefits tabs. The two cards on `join.html` summarize eligibility and benefits.
 - `about.html`, `updates.html`, `join.html`, `faq.html`, `contact.html`
 
 **FAQ is hidden for now.** `faq.html` is still in the repo and reachable by direct URL, but it's unlinked from the nav, footer and 404 page and left out of `sitemap.xml` and `llms.txt`. Keep the `noindex` meta tag on `faq.html`. To bring it back, restore the links and those two entries (see the commit "Hide FAQ page from navigation").
