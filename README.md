@@ -1,11 +1,11 @@
-# APG website redesign: interactive preview
+# Autism Providers of Georgia website
 
-A static preview of the proposed Autism Providers of Georgia (autismga.org) redesign, for review only. It is not the official APG site.
+The Autism Providers of Georgia website is hosted on Cloudflare Pages at https://autismga.org.
 
 - `index.html` includes seven keyboard-accessible Member benefits tabs. Keep the six benefit summaries in sync with `join.html`.
 - `about.html`, `updates.html`, `join.html`, `faq.html`, `contact.html`
 
-**FAQ is hidden for now.** `faq.html` is still in the repo and reachable by direct URL, but it's unlinked from the nav, footer and 404 page and left out of `sitemap.xml` and `llms.txt`. If the site launches while it's hidden, keep the `noindex` meta tag on `faq.html`. To bring it back, restore the links and those two entries (see the commit "Hide FAQ page from navigation").
+**FAQ is hidden for now.** `faq.html` is still in the repo and reachable by direct URL, but it's unlinked from the nav, footer and 404 page and left out of `sitemap.xml` and `llms.txt`. Keep the `noindex` meta tag on `faq.html`. To bring it back, restore the links and those two entries (see the commit "Hide FAQ page from navigation").
 
 Plain HTML/CSS/JS with no build step. Styles come from the APG design system (`css/bundle.css`, `css/apg-tokens.css`). Icons: Lucide (ISC license).
 
@@ -23,7 +23,7 @@ Deployed by Cloudflare Pages' GitHub integration: every push to `main` updates p
 
 Pages settings: framework preset `None`, build command empty, build output directory `/`.
 
-- `_headers`: response headers, including `X-Robots-Tag: noindex` (remove when this becomes the live site)
+- `_headers`: response headers, including `X-Robots-Tag: noindex` for Pages preview hosts
 - `404.html`: served for any missing URL. Without it, Pages would serve the home page for every unknown path.
 - Pages drops `.html` from URLs (`/about.html` redirects to `/about`); the relative links still work.
 
@@ -36,15 +36,10 @@ Preview locally the way Pages serves it: `npx wrangler pages dev .`
 - `robots.txt` allows all crawlers, AI assistants included, and points to `sitemap.xml`. Add new pages to `sitemap.xml` and `llms.txt`.
 - `llms.txt` is a plain-language summary for AI tools. It's a proposed convention, so treat it as cheap insurance rather than a guarantee.
 
-Until launch, every page is `noindex` (the meta tag on each page plus `X-Robots-Tag` in `_headers`).
+## Production indexing
 
-## Launch checklist
+The five public pages use canonical URLs on https://autismga.org. Keep the FAQ and 404 pages marked `noindex`. The Pages alias and branch deployments use host-specific exclusions in `_headers`. Do not add a global indexing block.
 
-1. Review the FAQ, verify the external membership form and confirm any policy notices against the issuing agency’s guidance.
-2. Remove `<meta name="robots" content="noindex, nofollow">` from `index`, `about`, `updates`, `join` and `contact` (keep it on `404.html` and the hidden FAQ).
-3. In `_headers`, remove the `X-Robots-Tag` line under `/*`. Keep the `pages.dev` rules so preview copies stay out of search.
-4. Add the `autismga.org` custom domain to the Pages project.
-5. Add 301 redirects in a `_redirects` file for any old autismga.org URLs that don't exist here.
-6. In Cloudflare, under **AI Crawl Control**, turn off "Block AI bots" and the managed robots.txt for autismga.org. Cloudflare blocks AI crawlers by default on new domains, which would undo the AI visibility work.
-7. Verify the domain in Google Search Console (DNS TXT record in Cloudflare) and submit `https://autismga.org/sitemap.xml`. Then import the site into Bing Webmaster Tools from Search Console (Bing also feeds ChatGPT and Copilot search).
-8. Check the home page and FAQ with Google's Rich Results Test.
+- Submit https://autismga.org/sitemap.xml in Google Search Console and Bing Webmaster Tools. Check URL Inspection after deployment.
+- Keep the sitemap aligned with public canonical URLs. Include modification dates only when they reflect actual page changes.
+- Add permanent redirects for retired URLs when a replacement is available.
