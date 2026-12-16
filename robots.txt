@@ -1,5 +1,5 @@
 # Crawlers and AI assistants are welcome. Never Disallow pages here: a blocked
-# page can't be read, so its noindex (used before launch) would be missed.
+# page can't be read, so its noindex would be missed.
 User-agent: *
 Allow: /
 
