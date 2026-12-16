@@ -25,14 +25,14 @@ Pages settings: framework preset `None`, build command empty, build output direc
 
 - `_headers`: response headers, including `X-Robots-Tag: noindex` for Pages preview hosts
 - `404.html`: served for any missing URL. Without it, Pages would serve the home page for every unknown path.
-- Pages drops `.html` from URLs (`/about.html` redirects to `/about`); the relative links still work.
+- Link directly to canonical paths like `/about` to avoid Pages redirects from `.html`.
 
 Preview locally the way Pages serves it: `npx wrangler pages dev .`
 
 ## Search and AI visibility
 
 - Every page has a canonical URL on `https://autismga.org`, Open Graph and Twitter tags (share image: `assets/og-image.jpg`), and square favicons.
-- `index.html` carries `Organization` and `WebSite` structured data (JSON-LD). `faq.html` carries `FAQPage` data that must match the visible questions and answers word for word: edit both together.
+- Each public page has JSON-LD matching its title, description and canonical URL. `index.html` also carries `Organization` and `WebSite` structured data (JSON-LD). `faq.html` carries `FAQPage` data that must match the visible questions and answers word for word: edit both together.
 - `robots.txt` allows all crawlers, AI assistants included, and points to `sitemap.xml`. Add new pages to `sitemap.xml` and `llms.txt`.
 - `llms.txt` is a plain-language summary for AI tools. It's a proposed convention, so treat it as cheap insurance rather than a guarantee.
 
